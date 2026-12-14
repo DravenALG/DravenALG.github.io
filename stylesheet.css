@@ -179,6 +179,11 @@ h3 { font-size: 1.25rem; }
 .publication-links .github-stars { margin-left: 0; }
 .publication-figure-link { display: block; cursor: zoom-in; }
 .publication-figure-link img { display: block; width: 100%; height: auto; max-height: 180px; object-fit: contain; }
+.playroom-cover {
+  /* Extend the paper background to match the Awesome RUA & VLA & WAM cover. */
+  aspect-ratio: 1784 / 882;
+  background: linear-gradient(#fdf1dc, #fcefda);
+}
 .publication--spotlight img { max-height: 216px; }
 .publication-figure-link:hover { outline: 1px solid var(--border-color); outline-offset: 4px; }
 .papertitle { color: var(--text-color); }
